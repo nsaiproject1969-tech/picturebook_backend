@@ -1,0 +1,89 @@
+# Virtual environments
+venv/
+.env/
+env/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env/
+.env.*
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Database
+*.db
+*.sqlite3
+
+# Secrets
+.env
+config/secrets.json
+
+# Coverage
+.coverage
+htmlcov/
+
+# Build
+dist/
+build/
+
+# Async temp / cache
+.cache/
+
+# AWS
+.aws/
+
+# Generated files
+output/
+temp/
+# Docker
+*.env.docker
+
+# Terraform (AWS infra later)
+.terraform/
+*.tfstate
+
+# Logs at scale
+*.out
+
+# Temporary uploads
+uploads/
+
+# Generated AI images
+generated_images/
+
+# PDFs
+*.pdf
+*.png
+*.jpg
+*.jpeg
